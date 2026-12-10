@@ -1,0 +1,26 @@
+Признак,Важность
+annual_income,0.25894365268944447
+customer_tenure_days,0.2144560746721675
+interest_rate,0.1307625756559579
+employment_status_Self-employed,0.09932497803378557
+principal_amount,0.08511013012275287
+loan_to_income_ratio_capped,0.06667553618561338
+industry_name_Energy,0.040813666123854404
+age_at_application,0.03821874186669988
+term_months,0.031205470244049228
+industry_name_Construction,0.01893368413900249
+industry_name_Hospitality,0.01069357343876587
+employment_status_Employed,0.00486191682790641
+loan_type_MORTGAGE,0.0
+loan_type_PERSONAL,0.0
+employment_status_Student,0.0
+industry_name_Education,0.0
+employment_status_Retired,0.0
+industry_name_Finance,0.0
+industry_name_Healthcare,0.0
+industry_name_Manufacturing,0.0
+industry_name_Professional Services,0.0
+industry_name_Public Sector,0.0
+industry_name_Retail,0.0
+industry_name_Tech,0.0
+industry_name_Transport,0.0
